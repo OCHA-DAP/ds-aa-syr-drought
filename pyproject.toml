@@ -1,0 +1,26 @@
+[project]
+name = "ds-aa-syr-drought"
+version = "0.1.0"
+description = "Syria drought: exposure, past droughts, funding and forecast skill"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "geopandas",
+    "numpy",
+    "pandas",
+    "rasterio",
+    "scipy",
+    "shapely",
+    "requests",
+]
+
+[dependency-groups]
+dev = ["ruff"]
+
+[tool.uv]
+package = false
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+extend-ignore = ["C408", "ISC004", "SIM115"]

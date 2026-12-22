@@ -1,10 +1,18 @@
+# R and Quarto (archived 2025 book)
 .Rproj.user
 .Rhistory
 .RData
 .Ruserdata
+archive/2025-book/_book/
+archive/2025-book/_freeze/
 
-book_syr_drought/_book/
-book_syr_drought/_publish.yml
+# Python
+.venv/
+__pycache__/
+.ruff_cache/
 
-book_syr_drought/_freeze/
-.scrapy/*
+# downloaded by scripts/fetch.py and scripts/fetch_grids.py
+data/raw/
+# intermediate files between scripts/analyse.py and scripts/build_site.py
+data/processed/results.json
+data/processed/grid.npz
